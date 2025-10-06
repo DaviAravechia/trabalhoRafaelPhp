@@ -1,5 +1,6 @@
 <?php
 include("auth.php");
+
 $resultado = "";
 if (isset($_POST['tabuada'])){
     $tabuada = $_POST['tabuada'];

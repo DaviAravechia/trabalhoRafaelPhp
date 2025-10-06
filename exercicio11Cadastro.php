@@ -28,6 +28,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
         echo "<p style='background-color:#d4edda; color:#155724; padding:10px;'>Aluno cadastrado com sucesso!</p>";
         echo '<p><a href="exercicio11Cadastro.html">Cadastrar outro aluno</a></p>';
+        echo '<p><a href="index.html">Voltar ao inicio</a></p>';
     } catch (PDOException $e) {
         // Caso matrícula duplicada ou erro
         if ($e->getCode() == 23000) { // violação de chave única

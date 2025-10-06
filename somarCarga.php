@@ -1,6 +1,7 @@
 <?php
 include("conexao1.php");
 include("auth.php");
+
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $matricula = trim($_POST['matricula']);
     $nova_carga = (int) $_POST['nova_carga'];
@@ -25,7 +26,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         $stmt->execute([$nova_total, $matricula]);
 
         echo "<p style='background-color:#d4edda; color:#155724; padding:10px;'>Carga horária atualizada com sucesso! Total agora: $nova_total horas.</p>";
-        echo '<p><a href="somar_carga.html">Atualizar outra carga</a></p>';
+        echo '<p><a href="somarCarga.html">Atualizar outra carga</a></p>';
+        echo '<p><a href="index.html">Voltar ao inicio</a></p>';
     } catch (PDOException $e) {
         echo "<p style='background-color:#f8d7da; color:#721c24; padding:10px;'>Erro: " . $e->getMessage() . "</p>";
     }

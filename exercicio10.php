@@ -61,6 +61,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     ?>
 
     <p><a href="exercicio10.html">Tentar novamente</a></p>
-    <p><a href="index.index">Voltar ao início</a></p>
+    <p><a href="index.html">Voltar ao início</a></p>
 </body>
 </html>
