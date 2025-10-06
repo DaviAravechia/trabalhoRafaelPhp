@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 4 - Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Exercício 4 - Calculadora com Switch</h1>
+
+    <form method="post" action="exercicio4.php">
+        <input type="number" step="any" name="num1" required placeholder="Número 1">
+        <select name="operacao" required>
+            <option value="+">+</option>
+            <option value="-">−</option>
+            <option value="*">×</option>
+            <option value="/">÷</option>
+            <option value="^">^ (potência)</option>
+            <option value="√">√ (raiz do primeiro número)</option>
+        </select>
+        <input type="number" step="any" name="num2" placeholder="Número 2 (exceto √)">
+        <button type="submit">Calcular</button>
+    </form>
+
+    <p><a href="index.html">Voltar ao início</a></p>
+</body>
+</html>

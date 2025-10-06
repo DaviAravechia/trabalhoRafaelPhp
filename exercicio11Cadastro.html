@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <title>Cadastro de Aluno</title>
+</head>
+<body>
+    <h1>Cadastro de Aluno</h1>
+
+    <form action="exercicio11Cadastro.php" method="post">
+        <label>Nome: <input type="text" name="nome" required></label><br><br>
+        <label>Matrícula: <input type="text" name="matricula" required></label><br><br>
+        <label>Curso: <input type="text" name="curso"></label><br><br>
+        <label>E-mail Institucional: <input type="email" name="email"></label><br><br>
+        <label>Telefone: <input type="text" name="telefone"></label><br><br>
+        <label>Endereço: <input type="text" name="endereco"></label><br><br>
+        <label>CEP: <input type="text" name="cep"></label><br><br>
+        <label>Cidade: <input type="text" name="cidade"></label><br><br>
+        <label>UF: <input type="text" name="uf" maxlength="2"></label><br><br>
+        <label>Curso para Horas Complementares: <input type="text" name="curso_horas"></label><br><br>
+        <label>Carga Horária: <input type="number" name="carga_horaria" min="0" value="0"></label><br><br>
+
+        <button type="submit">Cadastrar Aluno</button>
+        <p><a href="index.index">Voltar ao início</a></p>
+    </form>
+</body>
+</html>

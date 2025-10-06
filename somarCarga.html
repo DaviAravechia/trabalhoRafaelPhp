@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <title>Atualizar Carga Horária</title>
+</head>
+<body>
+    <h1>Atualizar Carga Horária do Aluno</h1>
+
+    <form action="somarCarga.php" method="post">
+        <label>Matrícula do aluno: <input type="text" name="matricula" required></label><br><br>
+        <label>Nova carga horária (horas a somar): <input type="number" name="nova_carga" min="1" required></label><br><br>
+        <button type="submit">Atualizar Carga Horária</button>
+    </form>
+
+    <p><a href="index.php">Voltar ao início</a></p>
+</body>
+</html>

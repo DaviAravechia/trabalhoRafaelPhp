@@ -1,0 +1,99 @@
+html,body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+}
+
+.positivo {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.negativo {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zero {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+form {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    padding: 8px;
+    margin: 5px;
+    font-size: 16px;
+}
+
+body.sucesso {
+    background-color: #d4edda;
+}
+
+body.erro {
+    background-color: #f8d7da;
+}
+
+.resultado-par {
+    color: #d4aa00;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.resultado-impar {
+    color: purple;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.menor {
+    color: green;
+    font-weight: bold;
+}
+
+.medio {
+    color: orange;
+    font-weight: bold;
+}
+
+.maior {
+    color: red;
+    font-weight: bold;
+}
+
+p {
+    font-size: 18px;
+}
+
+
